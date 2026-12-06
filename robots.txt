@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sammusker.com/sitemap.xml
